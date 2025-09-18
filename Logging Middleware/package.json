@@ -1,0 +1,35 @@
+{
+  "name": "smart-application-logger",
+  "version": "1.0.0",
+  "description": "An intelligent logging system that bridges applications with remote monitoring services while maintaining local reliability",
+  "main": "LoggingMiddleware.ts",
+  "scripts": {
+    "compile": "tsc LoggingMiddleware.ts",
+    "validate": "tsc --noEmit",
+    "test": "echo \"Test suite not yet implemented\" && exit 0"
+  },
+  "keywords": [
+    "smart-logging",
+    "application-monitoring",
+    "dual-channel-logging",
+    "typescript-logger",
+    "web-application-logging",
+    "session-tracking"
+  ],
+  "author": "Application Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "."
+  },
+  "bugs": {
+    "url": "."
+  },
+  "homepage": "."
+}
